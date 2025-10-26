@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>You Don't Belong</title>
+  <link rel="stylesheet" href="main.css" />
+  <link rel="icon" type="image/png" href="./img/favicon/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="./img/favicon/favicon.svg" />
+  <link rel="shortcut icon" href="./img/favicon/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./img/favicon/apple-touch-icon.png" />
+  <link rel="manifest" href="./img/favicon/site.webmanifest" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <button id="countBtn" aria-live="polite">Click me!!!</button>
+      <div id="counterDisplay" aria-label="Counter">0</div>
+    </div>
+  </header>
+    <div class="into-animation">
+        <canvas id="snowCanvas"> </canvas>
+    </div>
+  <div class="intro-screen">
+        <h1 class="flick">Welcome, Stranger</h1>
+        <p>This place will hurt you.</p>
+        <button id="enterBtn">Enter</button>
+  </div>
+
+  <div class="main-content hidden">
+
+    <section class="hero section-hidden">
+        <h2 class="flick">This place not meant for you</h2>
+        <p>You feel the air thicken. The silence isn't empty — it's watching.</p>
+    </section>
+
+
+    <section class="story section-hidden">
+        <h3 class="flick">What's the reason?</h3>
+        <p>
+        You walked in without knowing. The walls whisper. The light deceives.  
+        Every step forward is a step deeper into something you can't name.
+        </p>
+    </section>
+
+    <section class="phrases section-hidden">
+        <h3 class="flick">Voices</h3>
+        <ul id="phraseList"></ul>
+    </section>
+
+    <section class="cup-section section-hidden">
+        <button id="cupBtn">Take a rest</button>
+        <div id="messageBox" class="hidden">[A Cup of ████ might help...]</div>
+    </section>
+
+    <section class="exit section-hidden">
+        <a href="https://youtu.be/dQw4w9WgXcQ?si=NbdBnu-0cOWFUGMN" class="hover-reveal">Hover here if you want to leave.</a>
+        <div class="hidden-message">But where would you go?</div>
+    </section>
+  </div>
+
+    <div class="chess-overlay"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
